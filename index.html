@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今月使ったお金いくら — サポート / Money This Month — Support</title>
+<style>
+  :root {
+    --bg: #FDF6EF; --card: #FFFFFF; --border: #F3E5D8;
+    --accent: #F1959B; --accent2: #88C9A1;
+    --text: #5D4E43; --muted: #A79486;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.75; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; }
+  header { text-align: center; padding: 24px 0 8px; }
+  .icon {
+    width: 84px; height: 84px; border-radius: 22px; margin: 0 auto 16px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 44px; color: #fff; font-weight: 800;
+    box-shadow: 0 8px 24px rgba(241,149,155,.35);
+  }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: .95rem; margin: 0; }
+  .toggle { display: flex; gap: 8px; justify-content: center; margin: 24px 0 8px; }
+  .toggle button {
+    border: 1px solid var(--border); background: var(--card); color: var(--muted);
+    padding: 8px 18px; border-radius: 999px; font-size: .9rem; cursor: pointer;
+    font-weight: 600;
+  }
+  .toggle button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+    padding: 22px 24px; margin: 16px 0; box-shadow: 0 6px 18px rgba(0,0,0,.04);
+  }
+  h2 { font-size: 1.15rem; margin: 4px 0 12px; }
+  h3 { font-size: 1rem; margin: 18px 0 4px; }
+  p { margin: 6px 0; }
+  a { color: var(--accent); font-weight: 600; }
+  .btn {
+    display: inline-block; margin-top: 8px; padding: 12px 22px; border-radius: 999px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #fff !important; text-decoration: none; font-weight: 700;
+    box-shadow: 0 6px 16px rgba(241,149,155,.35);
+  }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 32px; }
+  [data-lang] { display: none; }
+  [data-lang].show { display: block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="icon">¥</div>
+    <h1>今月使ったお金いくら</h1>
+    <p class="sub">Money This Month — サポート / Support</p>
+  </header>
+
+  <div class="toggle">
+    <button id="btn-ja" class="active" onclick="setLang('ja')">日本語</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- Japanese -->
+  <div data-lang="ja" class="show">
+    <div class="card">
+      <h2>このアプリについて</h2>
+      <p>「今月使ったお金いくら」は、毎月の予算とあと使える金額がひと目でわかる、シンプルな支出記録アプリです。締め日を自由に設定でき、使った用途もカスタマイズできます。記録はすべてお使いの端末内にのみ保存され、外部への通信は一切行いません。</p>
+    </div>
+
+    <div class="card">
+      <h2>よくある質問</h2>
+
+      <h3>Q. 記録したデータはどこに保存されますか？</h3>
+      <p>A. すべてお使いのiPhone内にのみ保存されます。サーバーへの送信やアカウント登録はありません。アプリを削除するとデータも削除されるため、機種変更前などはご注意ください。</p>
+
+      <h3>Q. 締め日（1ヶ月の区切り）を変えたい</h3>
+      <p>A. 「設定」タブ →「毎月の締め日」から、1〜28日または末日を選べます。例：締め日を4日にすると、5日〜翌月4日を1ヶ月として集計します。</p>
+
+      <h3>Q. 予算を変えたい</h3>
+      <p>A. ホーム画面の「予算」表示の横にある鉛筆アイコンから、その月だけの予算を設定できます。毎月の基本予算は「設定」タブから変更できます。</p>
+
+      <h3>Q. 使った用途（カテゴリ）を追加・編集したい</h3>
+      <p>A. 「設定」タブ →「使った用途の管理」から、追加・名前やアイコン・色の変更・並べ替え・削除ができます。</p>
+
+      <h3>Q. デザインを変えたい</h3>
+      <p>A. 「設定」タブ →「デザインテーマ」で「やわらか」と「サイバー」の2種類から選べます。</p>
+
+      <h3>Q. 表示言語を変えたい</h3>
+      <p>A. 言語はお使いの端末の言語設定（日本語・英語）に自動で追従します。</p>
+    </div>
+
+    <div class="card">
+      <h2>お問い合わせ</h2>
+      <p>ご質問・不具合のご報告は、以下のGitHubのページからお願いします（GitHubアカウントが必要です）。</p>
+      <a class="btn" href="https://github.com/nekotatamao/ikuratukatta-support/issues/new">お問い合わせを送る</a>
+    </div>
+  </div>
+
+  <!-- English -->
+  <div data-lang="en">
+    <div class="card">
+      <h2>About the app</h2>
+      <p>Money This Month is a simple spending tracker that shows your monthly budget and how much you have left at a glance. You can set your own closing day and customize spending categories. All records are stored only on your device — the app never sends anything over the network.</p>
+    </div>
+
+    <div class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>Q. Where is my data stored?</h3>
+      <p>A. Everything is stored only on your iPhone. There is no server upload and no account. Deleting the app also deletes your data, so please be careful before changing devices.</p>
+
+      <h3>Q. How do I change the closing day (monthly cycle)?</h3>
+      <p>A. Go to the Settings tab → "Closing day" and choose a day from 1–28 or end of month. Example: with a closing day of the 4th, each month runs from the 5th to the 4th of the next month.</p>
+
+      <h3>Q. How do I change the budget?</h3>
+      <p>A. Tap the pencil icon next to the budget on the Home screen to set a budget for that specific month. You can change the default monthly budget from the Settings tab.</p>
+
+      <h3>Q. How do I add or edit categories?</h3>
+      <p>A. Go to the Settings tab → "Categories" to add, rename, recolor, reorder, or delete categories.</p>
+
+      <h3>Q. How do I change the design?</h3>
+      <p>A. Go to the Settings tab → "Theme" and choose between "Soft" and "Cyber".</p>
+
+      <h3>Q. How do I change the language?</h3>
+      <p>A. The app automatically follows your device's language setting (Japanese / English).</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>For questions or bug reports, please use the GitHub page below (a GitHub account is required).</p>
+      <a class="btn" href="https://github.com/nekotatamao/ikuratukatta-support/issues/new">Send an inquiry</a>
+    </div>
+  </div>
+
+  <footer>
+    <p><a href="privacy.html">プライバシーポリシー / Privacy Policy</a></p>
+    <p>© 2026 nekotatamao</p>
+  </footer>
+</div>
+
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-lang]').forEach(function(el){
+      el.classList.toggle('show', el.getAttribute('data-lang') === l);
+    });
+    document.getElementById('btn-ja').classList.toggle('active', l === 'ja');
+    document.getElementById('btn-en').classList.toggle('active', l === 'en');
+  }
+  // Follow the browser language on first load.
+  if ((navigator.language || 'ja').slice(0,2) === 'en') setLang('en');
+</script>
+</body>
+</html>

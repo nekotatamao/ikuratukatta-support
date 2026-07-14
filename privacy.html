@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー / Privacy Policy — 今月使ったお金いくら</title>
+<style>
+  :root {
+    --bg: #FDF6EF; --card: #FFFFFF; --border: #F3E5D8;
+    --accent: #F1959B; --accent2: #88C9A1;
+    --text: #5D4E43; --muted: #A79486;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.8; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; }
+  header { text-align: center; padding: 16px 0; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: .9rem; margin: 0; }
+  .toggle { display: flex; gap: 8px; justify-content: center; margin: 20px 0 8px; }
+  .toggle button {
+    border: 1px solid var(--border); background: var(--card); color: var(--muted);
+    padding: 8px 18px; border-radius: 999px; font-size: .9rem; cursor: pointer; font-weight: 600;
+  }
+  .toggle button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+    padding: 22px 24px; margin: 16px 0; box-shadow: 0 6px 18px rgba(0,0,0,.04);
+  }
+  h2 { font-size: 1.1rem; margin: 18px 0 6px; }
+  h2:first-child { margin-top: 4px; }
+  p { margin: 6px 0; }
+  a { color: var(--accent); font-weight: 600; }
+  .date { color: var(--muted); font-size: .9rem; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 32px; }
+  [data-lang] { display: none; }
+  [data-lang].show { display: block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>プライバシーポリシー / Privacy Policy</h1>
+    <p class="sub">今月使ったお金いくら / Money This Month</p>
+  </header>
+
+  <div class="toggle">
+    <button id="btn-ja" class="active" onclick="setLang('ja')">日本語</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- Japanese -->
+  <div data-lang="ja" class="show">
+    <div class="card">
+      <p class="date">最終更新日：2026年7月14日</p>
+
+      <h2>基本方針</h2>
+      <p>「今月使ったお金いくら」（以下「本アプリ」）は、開発者 nekotatamao が提供する個人向けの支出記録アプリです。本アプリは、利用者のプライバシーを最大限に尊重するよう設計されています。</p>
+
+      <h2>収集する情報</h2>
+      <p>本アプリは、利用者の個人情報および利用データを<strong>一切収集しません</strong>。利用者が入力した金額・用途・メモ・予算・設定などのすべての情報は、利用者のデバイス内にのみ保存され、外部のサーバーや開発者を含む第三者に送信されることはありません。</p>
+
+      <h2>ネットワーク通信</h2>
+      <p>本アプリはインターネット通信を行いません。アカウント登録・ログインもありません。</p>
+
+      <h2>第三者への提供・トラッキング</h2>
+      <p>本アプリは、広告・解析（アナリティクス）・トラッキング用のツールやSDKを一切使用しておらず、利用者のデータを第三者と共有・販売することはありません。</p>
+
+      <h2>データの管理と削除</h2>
+      <p>すべてのデータは利用者のデバイス内に保存されます。本アプリを削除すると、保存されたデータもデバイスから削除されます。</p>
+
+      <h2>お子さまのプライバシー</h2>
+      <p>本アプリはいかなる個人情報も収集しないため、年齢を問わず安全にご利用いただけます。</p>
+
+      <h2>本ポリシーの変更</h2>
+      <p>本ポリシーは、必要に応じて変更されることがあります。変更した場合は、本ページにて最新の内容を掲載します。</p>
+
+      <h2>お問い合わせ</h2>
+      <p>本ポリシーに関するご質問は、<a href="https://github.com/nekotatamao/ikuratukatta-support/issues/new">こちらのGitHubページ</a>までお願いします。</p>
+    </div>
+  </div>
+
+  <!-- English -->
+  <div data-lang="en">
+    <div class="card">
+      <p class="date">Last updated: July 14, 2026</p>
+
+      <h2>Overview</h2>
+      <p>Money This Month ("the App") is a personal spending tracker provided by the developer, nekotatamao. The App is designed to respect your privacy to the fullest extent.</p>
+
+      <h2>Information We Collect</h2>
+      <p>The App collects <strong>no personal information or usage data whatsoever</strong>. All information you enter — amounts, categories, memos, budgets, and settings — is stored only on your device and is never transmitted to any external server or to any third party, including the developer.</p>
+
+      <h2>Network Communication</h2>
+      <p>The App does not communicate over the internet. There is no account registration or sign-in.</p>
+
+      <h2>Third Parties & Tracking</h2>
+      <p>The App uses no advertising, analytics, or tracking tools or SDKs, and never shares or sells your data to third parties.</p>
+
+      <h2>Data Storage and Deletion</h2>
+      <p>All data is stored on your device. Deleting the App also removes the stored data from your device.</p>
+
+      <h2>Children's Privacy</h2>
+      <p>Because the App collects no personal information, it is safe to use for people of all ages.</p>
+
+      <h2>Changes to This Policy</h2>
+      <p>This policy may be updated as needed. Any changes will be posted on this page with the latest content.</p>
+
+      <h2>Contact</h2>
+      <p>For questions about this policy, please use <a href="https://github.com/nekotatamao/ikuratukatta-support/issues/new">this GitHub page</a>.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p><a href="index.html">サポート / Support</a></p>
+    <p>© 2026 nekotatamao</p>
+  </footer>
+</div>
+
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-lang]').forEach(function(el){
+      el.classList.toggle('show', el.getAttribute('data-lang') === l);
+    });
+    document.getElementById('btn-ja').classList.toggle('active', l === 'ja');
+    document.getElementById('btn-en').classList.toggle('active', l === 'en');
+  }
+  if ((navigator.language || 'ja').slice(0,2) === 'en') setLang('en');
+</script>
+</body>
+</html>
